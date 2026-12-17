@@ -18,8 +18,13 @@
 //  limitations under the License.
 //
 
+#if SWIFT_PACKAGE
+#import "FMDatabase.h"
+#import "FMDatabaseQueue.h"
+#else
 #import "fmdb/FMDatabase.h"
 #import "fmdb/FMDatabaseQueue.h"
+#endif
 
 @protocol FMDBMigrating;
 

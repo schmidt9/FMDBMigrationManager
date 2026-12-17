@@ -18,7 +18,7 @@
 //  limitations under the License.
 //
 
-#if SWIFT_PACKAGE
+#if __has_include("FMDatabase.h")
 #import "FMDatabase.h"
 #import "FMDatabaseQueue.h"
 #else
